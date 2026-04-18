@@ -1,3 +1,5 @@
+# Ignorar el modelo grande
+models/best_model.pkl
 # Entornos Virtuales
 .venv/
 venv/
